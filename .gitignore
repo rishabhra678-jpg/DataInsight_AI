@@ -1,0 +1,24 @@
+# Secrets and configurations
+.env
+.env.local
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Workspace configurations
+.agents/
+.gemini/
+
+# Project folders contents (keep the directories using .gitkeep)
+data/*
+!data/.gitkeep
+reports/*
+!reports/.gitkeep
